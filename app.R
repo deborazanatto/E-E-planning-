@@ -4,7 +4,7 @@ library(dplyr)
 library(shinyjs)
 library(writexl)
 
-# Funzione per creare ID validi
+#Funzione per creare ID validi
 gto_clean_id <- function(step) {
   gsub("[^A-Za-z0-9_]", "_", step)
 }
